@@ -41,16 +41,17 @@ You can request a specific format either:
 
 You may want to query the SPARQL endpoint without saving the query. You can do so by:
 
-1- Doing an HTTP GET on `/sparql` and specifying the `query` path parameter, with the URL-encoded query. Example:
+- Doing an HTTP GET on `/sparql` and specifying the `query` path parameter, with the URL-encoded query. Example:
 
-```curl http://yourhost.net/sparql?query=select%20*%20where%20%7B%3Fs%20%3Fp%20%3Fo%7D%20limit%201
+```
+curl http://yourhost.net/sparql?query=select%20*%20where%20%7B%3Fs%20%3Fp%20%3Fo%7D%20limit%201
 
 #for this query: select * where {?s ?p ?o} limit 1
 ```
 
 You can URL-encode any string with the [dencoder](http://meyerweb.com/eric/tools/dencoder/) Web app.
 
-2- Doing an HTTP POST on `/sparql` and specifying the query in the body of the request.
+- Doing an HTTP POST on `/sparql` and specifying the query in the body of the request.
 
 ```
 curl -X POST http://yourhost.net/sparql -d "select * where {?s ?p ?o} limit 1"
