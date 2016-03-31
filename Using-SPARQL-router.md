@@ -12,17 +12,15 @@ SPARQL router is an API engine that lets you share the results of SPARQL queries
 
 ### Configure
 
-Here
+[Here](https://github.com/ColinMaudry/sparql-router#configuration)
 
 ### Create queries
 
-There are two ways to create queries:asic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
-- Create a file in `/public/tables` or `/public/graphs` that contains the SPARQL query.
+There are two ways to create queries:
 
-You can update a query either by `POST`ing the query again, or by editing the corresponding query file.
+1) Create a file in `/public/tables`, `/public/graphs` or `/public/update` that contains the SPARQL query.
 
-- `POST` the query to `/tables` or `/graphs` depending on the query type, respectively `SELECT` queries on `/tables` and `DESCRIBE` and `CONSTRUCT` queries on `/graphs`. You need to specify the master credentials, configured in the app settings, with [basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
-- Create a file in `/public/tables` or `/public/graphs` that contains the SPARQL query.
+2) `POST` the query to `/public/tables`, `/public/graphs` or `/public/update` depending on the query type, respectively `SELECT` queries on `/tables` and `DESCRIBE` and `CONSTRUCT` queries on `/graphs`. You need to specify the master credentials, configured in [the app settings](https://github.com/ColinMaudry/sparql-router#configuration), with [basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
 
 You can update a query either by `POST`ing the query again, or by editing the corresponding query file.
 
