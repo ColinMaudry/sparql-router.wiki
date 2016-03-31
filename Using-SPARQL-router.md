@@ -14,7 +14,7 @@ SPARQL router is an API engine that lets you share the results of SPARQL queries
 
 [Here](https://github.com/ColinMaudry/sparql-router#configuration)
 
-### Create queries
+### Create and update queries
 
 There are two ways to create queries:
 
