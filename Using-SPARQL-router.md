@@ -26,9 +26,13 @@ When you create or update a query, the server returns the URL of the resulting c
 
 You can update a query either by `POST`ing the query again, or by editing the corresponding query file.
 
-### Getting query results from a canned query
+### Get query results from a canned query
 
 Do an HTTP GET to the query URL or open it in your Internet browser. A query URL looks like `http:/yourhost.net/tables/biggest-asian-cities`. No authentication is required.
+
+### Do a one-shot query
+
+You may want to query the SPARQL endpoint without saving the query. You can do so by:
 
 The response is the query results, in the default format (content-type) configured in the app configuration (`app.defaultAccept.{queryType}`).
 
