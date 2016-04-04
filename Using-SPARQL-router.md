@@ -52,6 +52,8 @@ You can update a query either by `POST`ing the query again, or by editing the co
 
 ### Get query results from a canned query
 
+![Get query results](https://www.lucidchart.com/publicSegments/view/7a81dea2-5876-49b1-b6fe-4d9771da152a/image.png)
+
 Do an HTTP GET to the query URL or open it in your Internet browser. A query URL looks like `http://yourhost.net/tables/biggest-asian-cities`. No authentication is required.
 
 The response is the query results, in the default format (content-type) configured in the app configuration (`app.defaultAccept.{queryType}`).
@@ -59,7 +61,7 @@ The response is the query results, in the default format (content-type) configur
 You can request a specific format either:
 
 - by specifying a content type in the `Accept` HTTP request header
-- by adding a file extension to the query URL (http://yourhost.net/tables/biggest-asian-cities**.csv**)
+- by adding a file extension to the query URL (http://yourhost.net/tables/biggest-asian-cities.csv)
 
 ### Do a one-shot query
 
