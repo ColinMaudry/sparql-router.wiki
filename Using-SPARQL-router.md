@@ -2,7 +2,7 @@ SPARQL router is an API engine that lets you share the results of SPARQL queries
 
 If you need assistance, feel free to email me at colin@maudry.com or ping me on Twitter at [@CMaudry](https://twitter.com/CMaudry).
 
-### Create and update queries
+### Create and update canned queries
 
 ![Create a query](https://www.lucidchart.com/publicSegments/view/0ea72916-0669-4b70-b388-dae7973c51b6/image.png)
 
