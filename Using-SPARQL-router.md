@@ -38,7 +38,7 @@ Although it's only necessary for the API documentation and having helpful feedba
 
 ### Create and update queries
 
-
+![Create a query](https://www.lucidchart.com/publicSegments/view/0ea72916-0669-4b70-b388-dae7973c51b6/image.png)
 
 There are two ways to create queries:
 
@@ -52,8 +52,6 @@ You can update a query either by `POST`ing the query again, or by editing the co
 
 ### Get query results from a canned query
 
-![Get query](https://www.lucidchart.com/publicSegments/view/cff1a6f9-7c31-475c-8249-ebab6983f4f3/image.png)
-
 Do an HTTP GET to the query URL or open it in your Internet browser. A query URL looks like `http://yourhost.net/tables/biggest-asian-cities`. No authentication is required.
 
 The response is the query results, in the default format (content-type) configured in the app configuration (`app.defaultAccept.{queryType}`).
@@ -65,7 +63,7 @@ You can request a specific format either:
 
 ### Do a one-shot query
 
-![one-shot](https://www.lucidchart.com/publicSegments/view/0ea72916-0669-4b70-b388-dae7973c51b6/image.png)
+![One shot](https://www.lucidchart.com/publicSegments/view/cff1a6f9-7c31-475c-8249-ebab6983f4f3/image.png)
 
 You may want to query the SPARQL endpoint without saving the query. You can do so by:
 
