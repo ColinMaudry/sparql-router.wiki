@@ -38,17 +38,21 @@ Although it's only necessary for the API documentation and having helpful feedba
 
 ### Create and update queries
 
+
+
 There are two ways to create queries:
 
 1) Create a file in `[app folder]/public/tables`, `[app folder]/public/graphs` or `[app folder]/public/update` that contains the SPARQL query.
 
-2) `POST` the query to `[app URL]/tables`, `[app URL]/public/graphs` or `[app URL]/public/update` depending on the query type, respectively `SELECT` queries on `/tables` and `DESCRIBE` and `CONSTRUCT` queries on `/graphs`. You must specify the master credentials, configured in [the app configuration](https://github.com/ColinMaudry/sparql-router#configuration), with [basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
+2) `POST` the query (see picture above) to `[app URL]/tables/[query name]`, `[app URL]/public/graphs/[query name]` or `[app URL]/public/update/[query name]` depending on the query type, respectively `SELECT` queries on `/tables` and `DESCRIBE` and `CONSTRUCT` queries on `/graphs`. You must specify the master credentials, configured in [the app configuration](https://github.com/ColinMaudry/sparql-router#configuration), with [basic authentication](https://en.wikipedia.org/wiki/Basic_access_authentication).
 
 When you create or update a query, the server returns the URL of the resulting canned query in the first line of the response.
 
 You can update a query either by `POST`ing the query again, or by editing the corresponding query file.
 
 ### Get query results from a canned query
+
+![Get query](https://www.lucidchart.com/publicSegments/view/cff1a6f9-7c31-475c-8249-ebab6983f4f3/image.png)
 
 Do an HTTP GET to the query URL or open it in your Internet browser. A query URL looks like `http://yourhost.net/tables/biggest-asian-cities`. No authentication is required.
 
@@ -60,6 +64,8 @@ You can request a specific format either:
 - by adding a file extension to the query URL (http://yourhost.net/tables/biggest-asian-cities**.csv**)
 
 ### Do a one-shot query
+
+![one-shot](https://www.lucidchart.com/publicSegments/view/0ea72916-0669-4b70-b388-dae7973c51b6/image.png)
 
 You may want to query the SPARQL endpoint without saving the query. You can do so by:
 
