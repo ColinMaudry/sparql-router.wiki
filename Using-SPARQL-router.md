@@ -1,5 +1,7 @@
 SPARQL router is an API engine that lets you share the results of SPARQL queries with a simple URL.
 
+If you need assistance, feel free to email me at colin@maudry.com or ping me on Twitter at [@CMaudry](https://twitter.com/CMaudry).
+
 ### Configure
 
 The default configuration sits in `[app folder]/config/default.json`. The default configuration queries the repository where I store [the data.gouv.fr (dgfr:) ontology](https://github.com/ColinMaudry/datagouvfr-rdf/blob/master/ontology/dgfr.ttl). This is also the data that I use for the tests.
