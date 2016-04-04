@@ -1,14 +1,4 @@
-
 SPARQL router is an API engine that lets you share the results of SPARQL queries with a simple URL.
-
-## Short version
-
-1. Set up the SPARQL endpoint your queries will hit in the app configuration
-1. Create (`POST`) the query you want to expose, giving it a meaningful name (Example: /tables/most-populated-cities-in-africa). You can also simply create an `.rq` file in `/public/tables` or `/public/graphs` directories.
-1. Share the URL, with the optional possibility to specify the format of the results (Example: /tables/most-populated-cities-in-africa**.csv**)
-1. Every time someone `GET` this URL, the query is run against the configured endpoint and returns the results
-
-## Long version
 
 ### Configure
 
@@ -88,7 +78,3 @@ curl -X POST http://yourhost.net/sparql -d "select * where {?s ?p ?o} limit 1"
 The response is the query results, in the default format (content-type) configured in the app configuration (`app.defaultAccept.{queryType}`).
 
 You can request a specific format by specifying a content type in the `Accept` HTTP request header.
-
-
-
-
