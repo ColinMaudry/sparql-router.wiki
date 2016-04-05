@@ -29,6 +29,33 @@ You can request a specific format either:
 - by specifying a content type in the `Accept` HTTP request header
 - by adding a file extension to the query URL (http://yourhost.net/tables/biggest-asian-cities.csv)
 
+#### Populating variables in the query
+
+In order to make your queries more flexible and reusable, you can replace variables of the canned query with values passed via URL parameters.
+
+Assume you saved the following query `which-organisation`:
+
+```sparql
+select ?personName ?organisation where {
+    ?person foaf:name ?personName ;
+            <uri:worksFor> ?organisation .
+}
+```
+
+You can populate the value of `?personName` and adapt the query by passing the value:
+
+```bash
+curl http://yourhost.net/tables/which-organisation?$personName="John Frusciante"
+```
+
+### View a query
+
+Queries created via `POST` are saved with the `.rq` extension, unless you created the file by hand:
+
+```bash
+curl http://yourhost.net/graphs/query-name.rq
+```
+
 ### Do a one-shot query
 
 ![One shot](https://www.lucidchart.com/publicSegments/view/cff1a6f9-7c31-475c-8249-ebab6983f4f3/image.png)
@@ -54,3 +81,5 @@ curl -X POST http://yourhost.net/sparql -d "select * where {?s ?p ?o} limit 1"
 The response is the query results, in the default format (content-type) configured in the app configuration (`app.defaultAccept.{queryType}`).
 
 You can request a specific format by specifying a content type in the `Accept` HTTP request header.
+
+One-shot queries use the configuration for table and graph queries (SELECT, DESCRIBE and CONSTRUCT), thus SPARQL Update queries may not work.
