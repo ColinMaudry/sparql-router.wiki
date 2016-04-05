@@ -36,6 +36,8 @@ In order to make your queries more flexible and reusable, you can replace variab
 Assume you saved the following query `which-organisation`:
 
 ```sparql
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+
 select ?personName ?organisation where {
     ?person foaf:name ?personName ;
             <uri:worksFor> ?organisation .
