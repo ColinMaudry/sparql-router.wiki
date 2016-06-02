@@ -28,14 +28,21 @@ Endpoint properties:
 If the endpoint is `http://mydomain.com/data/sparql`, `queryPath` must be `/data/sparql`.
 - `queryParameterName`: When passing a custom query to a SPARQL endpoint, you must use a URL parameter (Example: `http://mydomain.com/data/sparql?query=select%20*%20where%20%7B%3Fs%20%3Fp%20%3Fo%7D%20limit%201`). It's usally `query`, but in case your endpoint uses a different parameter name, you can change it here.
 - `headers`: an object in which you can add custom headers that will be sent with all SPARQL queries to the configured endpoint.
-- `defaultAccept`: when no `Accept` format is provided by the user request, these content types are requested by default
+
 
 #### The application
 
-[Certain actions](#actions-that-require-authentication) must be authenticated using the master user name and password:
+You can disable authentication if you want to enable anyone to use your instance of SPARQL router (see [the actions that require authentication](#actions-that-require-authentication). If authentication is enabled, you should configure the user name and password (HTTP Basic authentication):
 
 - `app.user`: the master user name
 - `app.password`: the master password
+
+Other properties:
+
+- `app.defaultAccept`: when no `Accept` format is provided by the user request, these content types are requested by default
+- `app.port`: the port on which the application runs
+- `app.maxQueryLength`: the maximum number of characters allowed in a query
+
 
 Although it's only necessary for the Swagger API documentation and to have helpful feedback when creating a query, you should configure the public facing URL (the URL your users hit to use the API):
 
