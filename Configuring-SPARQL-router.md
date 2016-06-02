@@ -8,7 +8,7 @@ The default configuration sits in `[app folder]/config/default.json`. Out-of-the
 
 The first thing to get started is consequently to make a copy of the default configuration template:
 
-```
+```bash
 cp config/default-template.json config/default.json
 ```
 
