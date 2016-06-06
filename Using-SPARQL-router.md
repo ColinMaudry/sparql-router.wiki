@@ -29,6 +29,8 @@ You can request a specific format either:
 - by specifying a content type in the `Accept` HTTP request header
 - by adding a file extension to the query URL (http://yourhost.net/api/tables/biggest-asian-cities.csv)
 
+See the possible extensions and content types per query type here. Certain SPARQL endpoints may not offer certain output formats.
+
 #### Populating variables in the query
 
 In order to make your queries more flexible and reusable, you can replace variables of the canned query with values passed via URL parameters.
