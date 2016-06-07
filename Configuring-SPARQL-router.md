@@ -52,7 +52,7 @@ Although it's only necessary for the Swagger API documentation and to have helpf
 
 #### Add the system queries to the system endpoint
 
-Certain actions performed by the SPARQL router require SPARQL queries, such as the creation of a new query. These queries use the same mechanisms as the queries created by users. In order to add or update the system queries and make the SPARQL router ready run:
+Certain actions performed by the SPARQL router require SPARQL queries, such as the creation of a new query. These queries use the same mechanisms as the queries created by users. In order to add or update the system queries and make the SPARQL router ready, run:
 
 ```bash
 npm run initialize
