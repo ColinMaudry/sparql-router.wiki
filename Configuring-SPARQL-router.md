@@ -12,7 +12,7 @@ The first thing to get started is consequently to make a copy of the default con
 cp config/default-template.json config/default.json
 ```
 
-#### The endpoints
+#### The SPARQL endpoints
 
 Two endpoints must be configured:
 
