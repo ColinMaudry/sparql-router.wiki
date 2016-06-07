@@ -29,7 +29,6 @@ If the endpoint is `http://mydomain.com/data/sparql`, `queryPath` must be `/data
 - `queryParameterName`: When passing a custom query to a SPARQL endpoint, you must use a URL parameter (Example: `http://mydomain.com/data/sparql?query=select%20*%20where%20%7B%3Fs%20%3Fp%20%3Fo%7D%20limit%201`). It's usally `query`, but in case your endpoint uses a different parameter name, you can change it here.
 - `headers`: an object in which you can add custom headers that will be sent with all SPARQL queries to the configured endpoint.
 
-
 #### The application
 
 You can disable authentication if you want to enable anyone to use your instance of SPARQL router (see [the actions that require authentication](#actions-that-require-authentication). If authentication is enabled, you should configure the user name and password (HTTP Basic authentication):
@@ -49,3 +48,16 @@ Although it's only necessary for the Swagger API documentation and to have helpf
 - `app.public.scheme`: whether the API is reachable via http or https protocol.
 - `app.public.hostname`: the domain where the API is deployed.
 - `app.public.port`: the port through which the API is reachable. If it's 80 (http) or 443 (https) you can leave it empty.
+
+
+#### Add the system queries to the system endpoint
+
+Certain actions performed by the SPARQL router require SPARQL queries, such as the creation of a new query. These queries use the same mechanisms as the queries created by users. In order to add or update the system queries and make the SPARQL router ready run:
+
+```bash
+npm run initialize
+```
+This command must be run:
+
+- when you deploy SPARQL router for the first time
+- when you upgrade SPARQL router to a newer version
