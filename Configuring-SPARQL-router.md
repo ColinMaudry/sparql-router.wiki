@@ -17,7 +17,7 @@ cp config/default-template.json config/default.json
 Two endpoints must be configured:
 
 - `endpoints.system`: the endpoint where the canned query metadata is stored. This is also the endpoint where the system queries are stored when you run `npm run initialize`.
-- `endpoints.default`: the endpoint that will be used for queries that are not
+- `endpoints.default`: the endpoint that will be used for queries that don't have a specified endpoint URL.
 
 Endpoint properties:
 
