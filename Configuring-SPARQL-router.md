@@ -4,6 +4,8 @@ If you need assistance, feel free to email me at colin@maudry.com or ping me on 
 
 ### Configure
 
+Make sure the application is [properly installed](https://github.com/ColinMaudry/sparql-router#installation).
+
 The default configuration sits in `[app folder]/config/default.json`. Out-of-the-clone, the configuration queries the repository where I store [the data.gouv.fr (dgfr:) ontology](https://github.com/ColinMaudry/datagouvfr-rdf/blob/master/ontology/dgfr.ttl). This is also the data that I use for the tests (as configured in `[app folder]/config/test.json`).
 
 The first thing to get started is consequently to make a copy of the default configuration template:
